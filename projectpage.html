@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+ 
+ <link rel="stylesheet"
+       href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+
+ 
+ <link rel="stylesheet" href="css/main.css">
+
+
+ <title>Leading Causes of Death | ResourcesForStudents</title>
+
+
+ <style>
+ 
+   body {
+     background-color: #000;
+     color: #f8f9fa;
+   }
+
+
+  
+   nav.navbar {
+     background: rgba(0, 0, 0, 0.8) !important;
+   }
+
+
+   nav a.nav-link,
+   nav .navbar-brand {
+     color: white !important;
+     font-weight: bold;
+   }
+
+
+   .navbar-toggler {
+     border-color: rgba(255,255,255,0.5);
+   }
+
+
+   .navbar-toggler-icon {
+     background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%28 255, 255, 255, 0.9 %29)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+   }
+
+
+   .carousel-caption h1,
+   .carousel-caption h2 {
+     font-weight: bold;
+     text-shadow: 2px 2px 6px black;
+   }
+
+
+   .carousel-caption p {
+     text-shadow: 1px 1px 4px black;
+   }
+
+
+   .section-title {
+     font-weight: 700;
+     margin-bottom: 0.75rem;
+     border-left: 4px solid #17a2b8;
+     padding-left: 0.75rem;
+   }
+
+
+   .card {
+     background-color: #111;
+     border: 1px solid #333;
+   }
+
+
+   .card-title {
+     font-weight: 600;
+   }
+
+
+   a.section-link {
+     color: #17a2b8;
+   }
+ </style>
+</head>
+
+
+<body>
+
+
+
+
+ <nav class="navbar navbar-expand-lg navbar-dark">
+   <a class="navbar-brand" href="#top">ResourcesForStudents</a>
+
+
+   <button class="navbar-toggler" type="button" data-toggle="collapse"
+           data-target="#navbarNav">
+     <span class="navbar-toggler-icon"></span>
+   </button>
+
+
+   <div class="collapse navbar-collapse" id="navbarNav">
+     <ul class="navbar-nav ml-auto">
+       <li class="nav-item">
+         <a class="nav-link" href="#overview">Overview</a>
+       </li>
+       <li class="nav-item">
+         <a class="nav-link" href="#questions">Research Questions</a>
+       </li>
+       <li class="nav-item">
+         <a class="nav-link" href="#visualizations">Visualizations</a>
+       </li>
+       <li class="nav-item">
+         <a class="nav-link" href="#timeline">Timeline</a>
+       </li>
+     </ul>
+   </div>
+ </nav>
+
+
+
+
+
+
+ <div id="mainCarousel" class="carousel slide" data-ride="carousel" data-interval="4000">
+
+
+ 
+   <ol class="carousel-indicators">
+     <li data-target="#mainCarousel" data-slide-to="0" class="active"></li>
+   </ol>
+
+
+   <div class="carousel-inner">
+
+
+    
+     <div class="carousel-item active">
+       <img src="https://www.weisspaarz.com/wp-content/uploads/2019/09/Accidents_OG-1.png"
+            class="d-block w-100"
+            alt="Accidents and leading causes of death infographic">
+       <div class="carousel-caption d-none d-md-block">
+         <h1>Leading Causes of Death in the United States</h1>
+         <p>Exploring trends in mortality, overdoses, and public health across states and age groups.</p>
+       </div>
+     </div>
+
+
+ 
+
+
+   </div>
+
+
+
+
+   <a class="carousel-control-prev" href="#mainCarousel" role="button" data-slide="prev">
+     <span class="carousel-control-prev-icon"></span>
+     <span class="sr-only">Previous</span>
+   </a>
+   <a class="carousel-control-next" href="#mainCarousel" role="button" data-slide="next">
+     <span class="carousel-control-next-icon"></span>
+     <span class="sr-only">Next</span>
+   </a>
+
+
+ </div>
+
+
+
+
+ 
+ <div class="container my-5" id="overview">
+   <div class="row">
+     <div class="col-lg-8">
+       <h2 class="section-title">Project Overview</h2>
+       <p>
+         This project analyzes the <strong>leading causes of death in the United States</strong>, with a focus on
+         overdose death rates, unintentional injuries, and differences across states, age groups, and time.
+         Using public health datasets (including NCHS and overdose mortality data), the goal is to uncover patterns
+         in mortality and communicate them with clear data visualizations.
+       </p>
+     </div>
+     <div class="col-lg-4">
+       <div class="card h-100">
+         <div class="card-body">
+           <h5 class="card-title">US Public Health</h5>
+           <p class="card-text mb-1">
+             Course: <strong>US Public Health</strong><br>
+             Team: <strong>ResourcesForStudents</strong><br>
+             Dataset: Leading Causes of Death, Overdose Death Rates
+           </p>
+           <hr class="border-secondary">
+           <p class="card-text mb-0">
+             Key Deliverable: Interactive visualizations and a final analysis about mortality trends in the US.
+           </p>
+         </div>
+       </div>
+     </div>
+   </div>
+ </div>
+
+
+
+
+
+
+ <div class="container mb-5" id="questions">
+   <h2 class="section-title">Research Questions</h2>
+   <div class="row">
+     <div class="col-md-12">
+       <ol>
+         <li>What is the most common cause(s) of death in the United States?</li>
+         <li>Is there a certain age range with the highest mortality rate? What is it?</li>
+         <li>How do overdose death rates affect other causes of death?</li>
+         <li>Do less populated states tend to have lower mortality rates?</li>
+         <li>Is there a certain time of year or specific months when mortality rates tend to be higher or lower?</li>
+         <li>Which states have the highest rate of deaths due to unintentional injuries versus overdoses (given that unintentional injuries are a leading cause of death)?</li>
+       </ol>
+     </div>
+   </div>
+ </div>
+
+
+
+
+
+
+ <div class="container mb-5" id="visualizations">
+   <h2 class="section-title">Planned Visualizations</h2>
+   <div class="row">
+     <div class="col-md-6 mb-3">
+       <div class="card h-100">
+         <div class="card-body">
+           <h5 class="card-title">Visualization 1: Choropleth / Heat Map</h5>
+           <p class="card-text">
+             A <strong>US state-level choropleth or heat map</strong> showing where the number of deaths is highest.
+             States will be shaded based on total deaths or death rates, helping us quickly identify geographic
+             patterns in mortality.
+           </p>
+         </div>
+       </div>
+     </div>
+
+
+     <div class="col-md-6 mb-3">
+       <div class="card h-100">
+         <div class="card-body">
+           <h5 class="card-title">Visualization 2: Bubble Chart</h5>
+           <p class="card-text">
+             A <strong>bubble chart</strong> plotting age vs. state death rates. The color and size of each bubble
+             will represent the type of death (for example, overdose vs. unintentional injury) and the corresponding
+             rate. This helps compare how strongly different causes of death affect age groups and states.
+           </p>
+         </div>
+       </div>
+     </div>
+   </div>
+ </div>
+
+
+
+
+
+
+ <div class="container mb-5" id="timeline">
+   <h2 class="section-title">Project Timeline</h2>
+   <div class="row">
+     <div class="col-md-4 mb-3">
+       <div class="card h-100">
+         <div class="card-body">
+           <h5 class="card-title">Week 1</h5>
+           <p class="card-text">
+             • Collect and clean data<br>
+             • Brainstorm visualizations<br>
+             • Set project timelines and assign roles
+           </p>
+         </div>
+       </div>
+     </div>
+
+
+     <div class="col-md-4 mb-3">
+       <div class="card h-100">
+         <div class="card-body">
+           <h5 class="card-title">Week 2</h5>
+           <p class="card-text">
+             • Build visualizations (choropleth & bubble chart)<br>
+             • Conduct deeper analysis<br>
+             • Consider additional datasets if needed
+           </p>
+         </div>
+       </div>
+     </div>
+
+
+     <div class="col-md-4 mb-3">
+       <div class="card h-100">
+         <div class="card-body">
+           <h5 class="card-title">Week 3</h5>
+           <p class="card-text">
+             • Final analysis and interpretation<br>
+             • Clean up project code and visuals<br>
+             • Prepare slides / final presentation
+           </p>
+         </div>
+       </div>
+     </div>
+   </div>
+ </div>
+
+
+
+
+
+
+ <div class="container-fluid py-3" style="background: rgba(0,0,0,0.9);">
+   <div class="row justify-content-center">
+     <div class="col-md-8 text-center text-light">
+       <h6 class="mb-2">© 2025 ResourcesForStudents. All rights reserved.</h6>
+       <a href="#" class="text-light mr-3 section-link">Data Sources</a>
+       <a href="#" class="text-light mr-3 section-link">Project Team</a>
+       <a href="#" class="text-light section-link">Contact</a>
+     </div>
+   </div>
+ </div>
+
+
+
+
+ <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+ <script src="js/main.js"></script>
+</body>
+</html>
+
+
+
